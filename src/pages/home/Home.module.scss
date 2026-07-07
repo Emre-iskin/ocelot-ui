@@ -1,0 +1,132 @@
+.home {
+    height: 100%;
+    user-select: none;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.homeScreen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+    padding: 32px 24px;
+    box-sizing: border-box;
+
+    @media (max-width: 600px) {
+        padding: 24px 16px;
+    }
+}
+
+.logoContainer {
+    margin-bottom: 24px;
+    flex-shrink: 0;
+
+    @media (max-width: 600px) {
+        margin-bottom: 16px;
+    }
+}
+
+.logo {
+    height: 72px;
+    width: auto;
+    border-radius: 18px;
+
+    @media (max-width: 600px) {
+        height: 56px;
+        border-radius: 14px;
+    }
+}
+
+.cardGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    max-width: 520px;
+    width: 100%;
+    box-sizing: border-box;
+
+    @media (max-width: 600px) {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: var(--secondary-background);
+    border: 1px solid var(--tertiary-foreground);
+    border-radius: var(--borderRadius-md, 12px);
+    cursor: pointer;
+    transition: all 0.15s ease;
+    text-align: left;
+    min-height: 60px;
+    overflow: hidden;
+
+    @media (max-width: 600px) {
+        padding: 12px 14px;
+        min-height: 52px;
+    }
+
+    &:hover {
+        background: var(--tertiary-background);
+        filter: brightness(1.05);
+    }
+
+    &:active {
+        transform: scale(0.98);
+    }
+}
+
+.cardIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--primary-background);
+    color: var(--foreground);
+    flex-shrink: 0;
+
+    @media (max-width: 600px) {
+        width: 36px;
+        height: 36px;
+    }
+}
+
+.cardContent {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.cardTitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--foreground);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    @media (max-width: 600px) {
+        font-size: 13px;
+    }
+}
+
+.cardDescription {
+    font-size: 12px;
+    color: var(--tertiary-foreground);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    @media (max-width: 600px) {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,373 @@
+.loginContainer {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--primary-background);
+    user-select: none;
+    overflow: hidden;
+}
+
+.topBar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    background: var(--secondary-background);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    z-index: 10;
+}
+
+.topBarLeft {
+    display: flex;
+    align-items: center;
+}
+
+.topBarLogo {
+    height: 28px;
+}
+
+.topBarRight {
+    display: flex;
+    align-items: center;
+}
+
+.centerContent {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    overflow-y: auto;
+}
+
+.authCard {
+    width: 100%;
+    max-width: 480px;
+    background: var(--secondary-background);
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.authHeader {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.authLogo {
+    width: 80px;
+    height: 80px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.authTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--foreground);
+    margin: 0 0 8px 0;
+}
+
+.authSubtitle {
+    font-size: 14px;
+    color: var(--secondary-foreground);
+    margin: 0;
+}
+
+.authForm {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formLabel {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--secondary-foreground);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.formInput {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: var(--foreground);
+    background: var(--primary-background);
+    border: 2px solid transparent;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    box-sizing: border-box;
+
+    &::placeholder {
+        color: var(--secondary-foreground);
+        opacity: 0.6;
+    }
+
+    &:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px rgba(184, 202, 205, 0.15);
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.formInputError {
+    border-color: var(--error) !important;
+    box-shadow: 0 0 0 3px rgba(255, 180, 171, 0.15) !important;
+}
+
+.formError {
+    font-size: 12px;
+    color: var(--error);
+    margin-top: 4px;
+}
+
+.submitButton {
+    width: 100%;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.1s ease;
+    margin-top: 8px;
+
+    &:hover {
+        opacity: 0.9;
+    }
+
+    &:active {
+        transform: scale(0.98);
+    }
+
+    &:disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+    }
+}
+
+.formDivider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 8px 0;
+
+    &::before,
+    &::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    span {
+        font-size: 12px;
+        color: var(--secondary-foreground);
+        text-transform: uppercase;
+    }
+}
+
+.formLinks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.formLink {
+    font-size: 13px;
+    color: var(--secondary-foreground);
+
+    a {
+        color: var(--accent);
+        font-weight: 500;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+.globalError {
+    padding: 12px 16px;
+    background: rgba(237, 66, 69, 0.1);
+    border: 1px solid rgba(237, 66, 69, 0.3);
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--error);
+}
+
+.successContainer {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.successIcon {
+    width: 64px;
+    height: 64px;
+    background: var(--success);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+
+    svg {
+        width: 32px;
+        height: 32px;
+        color: white;
+    }
+}
+
+.successTitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--foreground);
+    margin: 0 0 8px 0;
+}
+
+.successSubtitle {
+    font-size: 14px;
+    color: var(--secondary-foreground);
+    margin: 0 0 24px 0;
+}
+
+.successButton {
+    display: inline-block;
+    padding: 12px 32px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background: var(--accent);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.loadingContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.footer {
+    padding: 16px 24px;
+    background: var(--secondary-background);
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footerLinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 12px;
+
+    a {
+        color: var(--secondary-foreground);
+        text-decoration: none;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: var(--foreground);
+        }
+    }
+}
+
+.footerDot {
+    width: 4px;
+    height: 4px;
+    background: var(--secondary-foreground);
+    border-radius: 50%;
+    opacity: 0.5;
+}
+
+@media only screen and (max-width: 520px) {
+    .authCard {
+        padding: 24px;
+        border-radius: 0;
+        max-width: unset;
+        min-height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .centerContent {
+        padding: 0;
+    }
+
+    .authLogo {
+        width: 64px;
+        height: 64px;
+    }
+
+    .authTitle {
+        font-size: 20px;
+    }
+
+    .footer {
+        display: none;
+    }
+
+    .topBar {
+        padding: 12px 16px;
+    }
+
+    .topBarLogo {
+        height: 24px;
+    }
+
+    .formInput {
+        padding: 14px 16px;
+        font-size: 16px; /* Prevents iOS zoom on focus */
+    }
+
+    .submitButton {
+        padding: 16px 24px;
+        font-size: 16px;
+    }
+}
